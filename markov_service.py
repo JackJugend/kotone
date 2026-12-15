@@ -115,7 +115,7 @@ MARKOV_MENTION_RANDOM_CHANCE_MAX = min(
         _number(MARKOV_CONFIG.get("mention_random_chance_max"), 0.30),
     ),
 )
-MARKOV_MAX_WORDS = max(5, _integer(MARKOV_CONFIG.get("max_words"), 35))
+MARKOV_MAX_WORDS = max(10, _integer(MARKOV_CONFIG.get("max_words"), 70))
 
 
 class KotoneMarkovBot:
